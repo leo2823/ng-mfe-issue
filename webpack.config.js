@@ -26,8 +26,16 @@ module.exports = merge(
 
   }),
   {
+    experiments: {
+      outputModule: true
+    },
+    output: {
+      module: true,
+      scriptType: "module"
+    },
     optimization: {
-      // concatenateModules: false
+      concatenateModules: false,
+      runtimeChunk: false
     }
   }
 );
